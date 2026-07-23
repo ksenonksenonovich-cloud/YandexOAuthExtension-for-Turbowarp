@@ -1,1 +1,1 @@
-# YandexOAuthExtension-for-Turbowarp
+# GreenLowersStore-SDK-Extension-for-Turbowarp

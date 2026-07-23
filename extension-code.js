@@ -1,5 +1,5 @@
 (function() {
-    const extensionName = 'YandexAuth';
+    const extensionName = 'GreenLowersStore SDK';
 
     class YandexAuth {
         constructor(runtime) {
